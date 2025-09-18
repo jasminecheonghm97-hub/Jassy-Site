@@ -1,0 +1,31 @@
+project:
+  type: website
+
+website:
+  title: "Jassy R series"
+  navbar:
+    left:
+      - text: "R series"
+        menu: 
+          - text: "Ep 1"
+            href: Hands-on1.html
+          - text:"Episode 2"
+            href: Hands-on2.html
+          - text: "Now You See It"
+            href: xxx.html
+      - text: "Intro to R site"
+        href: xx1.html
+      - href: index.qmd
+        text: Home
+      - about.qmd
+
+format:
+  html:
+    theme:
+      - cosmo
+      - brand
+    css: styles.css
+    toc: true
+
+editor: visual
+
